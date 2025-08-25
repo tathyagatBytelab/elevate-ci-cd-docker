@@ -83,3 +83,13 @@ After the first successful run:
 
 ## Attribution
 Elevate Labs Internship – DevOps Project.
+
+---
+
+## 📸 Screenshots
+
+### 1. NPM install and local run
+![NPM Install](screenshots/1-npm-install.png)
+
+### 2. Docker container running on port 3000
+![Docker Run](screenshots/2-docker-run.png)
