@@ -1,0 +1,14 @@
+{
+  "name": "elevate-ci-cd-docker",
+  "version": "1.0.0",
+  "description": "Sample project for CI/CD with GitHub Actions and Docker (Elevate Labs Internship)",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "test": "jest --ci"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "license": "MIT"
+}
